@@ -21,9 +21,9 @@ To be decided.
 
 ## Team
 
-- Member 1
-- Member 2
-- Member 3
+- Sherin
+- Ann
+- Ebin
 
 ## Project Status
 
