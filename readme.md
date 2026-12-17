@@ -21,9 +21,15 @@ To be decided.
 
 ## Team
 
+<<<<<<< Updated upstream
 - Sherin
 - Ann
 - Ebin
+=======
+- Ann
+- Ebin
+- Sherin
+>>>>>>> Stashed changes
 
 ## Project Status
 
