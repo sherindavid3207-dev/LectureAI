@@ -1,4 +1,4 @@
-# Smart Learning Platform
+# LectureAI
 
 An AI-powered learning platform designed to
 make studying, revision and self-assessment
